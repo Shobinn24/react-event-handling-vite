@@ -1,59 +1,52 @@
-# Lab: Password Input
+# Password Input Event Handling Lab
 
-## Overview
-Now that you've learned how to work with events in React, it's time to build something and put those skills to use! Your goal for this lab is to add events in React to practice building event handling.
+A React application demonstrating event handling for password input tracking and mouse movement detection, built as part of security feature development practice.
 
-You are working with a client to create a new password input within their website. They would like to keep track of when the user is typing as well as when the user hovers over and away from the submit button. This is to help with checking the cadence of their typing and the movement of their mouse for the purpose of adding anti-botting security for their user. Your task is to add these three events and functions related to the events so that the security engineer can easily come in and apply their anti-bot measures easily.
+## Features
 
-## Task 1: Define the Problem
-- Create a password input that will track the changing of text and the mouse movements.
+- **Password Input Tracking**: Monitors user typing activity in password field
+- **Mouse Movement Detection**: Tracks mouse enter/leave events on submit button
+- **Console Logging**: All events logged for debugging and security analysis
 
-## Task 2: Determine the Design
-### Determine Component Tree
+## Technologies Used
+
+- React 18
+- Vite
+- JavaScript ES6+
+- CSS3
+
+## Installation
+```bash
+npm install
+npm run dev
 ```
-└── App
-    ├── PasswordInput
-    └── SubmitButton
+
+## Component Structure
 ```
-### Isolate/Develop Design per Component
+App
+├── PasswordInput (tracks onChange events)
+└── SubmitButton (tracks onMouseEnter/onMouseLeave events)
+```
 
-## Task 3: Develop the Code
-### Create Components
-#### PasswordInput:
-- Create `PasswordInput` React component
-- Render an `<input>` with a password type
+## Events Implemented
 
-#### SubmitButton:
-- Create a `SubmitButton` React component
-- Render a `<button>` with the text “Submit Password”
+### PasswordInput Component
+- `onChange` - Fires when user types in password field
+- Logs: "Entering password..."
 
-### Add Events to Elements
-#### PasswordInput:
-- Add a change event to the `<input>`
+### SubmitButton Component  
+- `onMouseEnter` - Fires when mouse hovers over button
+- `onMouseLeave` - Fires when mouse exits button
+- Logs: "Mouse Entering" / "Mouse Exiting"
 
-#### SubmitButton:
-- Add a mouse enter event to the `<button>`
-- Add a mouse leave event to the `<button>`
+## Use Case
 
-### Create Event Handler Functions
-#### PasswordInput:
-- Create a `handleChange` function
-- Add a `console.log` to print out “Entering password…”
+This implementation provides a foundation for anti-bot security measures by tracking:
+- Typing cadence (via onChange events)
+- Mouse movement patterns (via hover events)
 
-#### SubmitButton:
-- Create a `handleEnter` function
-- Add a `console.log` to print out “Mouse Entering”
-- Create a `handleLeave` function
-- Add a `console.log` to print out “Mouse Exiting”
+Security engineers can extend these event handlers to implement bot detection algorithms.
 
-### Call Function in Respective Event
+## Author
 
-## Task 4: Test and Refine
-- Debugging and testing during coding
-
-## Task 5: Document and Maintain
-
-## Tools and Resources
-- **GitHub Repository:** [React Event Handling Vite Lab](https://github.com/learn-co-curriculum/react-event-handling-vite-lab)
-- **Event Handling in React:** [React Documentation](https://react.dev/learn/responding-to-events#adding-event-handlers)
-
+Shobinn Clark - Flatiron School Full-Stack Software Engineering Program
